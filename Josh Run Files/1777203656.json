@@ -1,0 +1,877 @@
+{
+  "acts": [
+    "ACT.UNDERDOCKS",
+    "ACT.HIVE",
+    "ACT.GLORY"
+  ],
+  "ascension": 9,
+  "build_id": "v0.103.2",
+  "game_mode": "custom",
+  "killed_by_encounter": "ENCOUNTER.SLUDGE_SPINNER_WEAK",
+  "killed_by_event": "NONE.NONE",
+  "map_point_history": [
+    [
+      {
+        "map_point_type": "ancient",
+        "player_stats": [
+          {
+            "cards_gained": [
+              {
+                "id": "CARD.ARMAMENTS"
+              },
+              {
+                "id": "CARD.ARMAMENTS"
+              },
+              {
+                "id": "CARD.ARMAMENTS"
+              },
+              {
+                "id": "CARD.ARMAMENTS"
+              },
+              {
+                "id": "CARD.ARMAMENTS"
+              },
+              {
+                "id": "CARD.COLD_SNAP"
+              },
+              {
+                "id": "CARD.SPIRIT_OF_ASH"
+              },
+              {
+                "id": "CARD.CASCADE"
+              },
+              {
+                "id": "CARD.COLOSSUS"
+              },
+              {
+                "id": "CARD.SOUL_STORM"
+              },
+              {
+                "id": "CARD.DEBILITATE"
+              },
+              {
+                "id": "CARD.RAINBOW"
+              },
+              {
+                "id": "CARD.WHIRLWIND"
+              },
+              {
+                "id": "CARD.DEFRAGMENT"
+              },
+              {
+                "id": "CARD.IRON_WAVE"
+              },
+              {
+                "id": "CARD.GAMMA_BLAST"
+              },
+              {
+                "id": "CARD.ORBIT"
+              },
+              {
+                "id": "CARD.MEMENTO_MORI"
+              },
+              {
+                "id": "CARD.BARRICADE"
+              },
+              {
+                "id": "CARD.NULL"
+              },
+              {
+                "id": "CARD.PERFECTED_STRIKE"
+              },
+              {
+                "id": "CARD.KNOW_THY_PLACE"
+              },
+              {
+                "id": "CARD.REAP"
+              },
+              {
+                "id": "CARD.DASH"
+              },
+              {
+                "id": "CARD.ADAPTIVE_STRIKE"
+              },
+              {
+                "id": "CARD.SHATTER"
+              },
+              {
+                "id": "CARD.DREDGE"
+              },
+              {
+                "id": "CARD.CLEANSE"
+              },
+              {
+                "id": "CARD.DEATHBRINGER"
+              },
+              {
+                "id": "CARD.BIG_BANG"
+              },
+              {
+                "id": "CARD.AFTERIMAGE"
+              },
+              {
+                "id": "CARD.HOTFIX"
+              },
+              {
+                "id": "CARD.CREATIVE_AI"
+              },
+              {
+                "id": "CARD.HEADBUTT"
+              },
+              {
+                "id": "CARD.SEEKING_EDGE"
+              },
+              {
+                "id": "CARD.HIDDEN_GEM"
+              },
+              {
+                "id": "CARD.ULTIMATE_DEFEND"
+              },
+              {
+                "id": "CARD.SPLASH"
+              },
+              {
+                "id": "CARD.ENTROPY"
+              },
+              {
+                "id": "CARD.LIFT"
+              }
+            ],
+            "current_gold": 99,
+            "current_hp": 64,
+            "damage_taken": 0,
+            "event_choices": [
+              {
+                "title": {
+                  "key": "SPECIALIZED.title",
+                  "table": "modifiers"
+                }
+              },
+              {
+                "title": {
+                  "key": "INSANITY.title",
+                  "table": "modifiers"
+                }
+              },
+              {
+                "title": {
+                  "key": "ALL_STAR.title",
+                  "table": "modifiers"
+                }
+              }
+            ],
+            "gold_gained": 0,
+            "gold_lost": 0,
+            "gold_spent": 0,
+            "gold_stolen": 0,
+            "hp_healed": 64,
+            "max_hp": 80,
+            "max_hp_gained": 0,
+            "max_hp_lost": 0,
+            "player_id": 76561199090321169
+          },
+          {
+            "cards_gained": [
+              {
+                "id": "CARD.FOCUSED_STRIKE"
+              },
+              {
+                "id": "CARD.FOCUSED_STRIKE"
+              },
+              {
+                "id": "CARD.FOCUSED_STRIKE"
+              },
+              {
+                "id": "CARD.FOCUSED_STRIKE"
+              },
+              {
+                "id": "CARD.FOCUSED_STRIKE"
+              },
+              {
+                "id": "CARD.VOID_FORM"
+              },
+              {
+                "id": "CARD.GLIMMER"
+              },
+              {
+                "id": "CARD.PARTICLE_WALL"
+              },
+              {
+                "id": "CARD.HAUNT"
+              },
+              {
+                "id": "CARD.FOOTWORK"
+              },
+              {
+                "id": "CARD.LEGION_OF_BONE"
+              },
+              {
+                "id": "CARD.SWORD_SAGE"
+              },
+              {
+                "id": "CARD.VOLTAIC"
+              },
+              {
+                "id": "CARD.MURDER"
+              },
+              {
+                "id": "CARD.SHROUD"
+              },
+              {
+                "id": "CARD.JUGGLING"
+              },
+              {
+                "id": "CARD.BLOOD_WALL"
+              },
+              {
+                "id": "CARD.HAND_TRICK"
+              },
+              {
+                "id": "CARD.SHARED_FATE"
+              },
+              {
+                "id": "CARD.BURY"
+              },
+              {
+                "id": "CARD.GLITTERSTREAM"
+              },
+              {
+                "id": "CARD.ERADICATE"
+              },
+              {
+                "id": "CARD.ALIGNMENT"
+              },
+              {
+                "id": "CARD.NEUROSURGE"
+              },
+              {
+                "id": "CARD.MOMENTUM_STRIKE"
+              },
+              {
+                "id": "CARD.SOW"
+              },
+              {
+                "id": "CARD.PILLAGE"
+              },
+              {
+                "id": "CARD.UP_MY_SLEEVE"
+              },
+              {
+                "id": "CARD.DOUBLE_ENERGY"
+              },
+              {
+                "id": "CARD.GUNK_UP"
+              },
+              {
+                "id": "CARD.PUTREFY"
+              },
+              {
+                "id": "CARD.INFLAME"
+              },
+              {
+                "id": "CARD.DEMONIC_SHIELD"
+              },
+              {
+                "id": "CARD.HIDDEN_DAGGERS"
+              },
+              {
+                "id": "CARD.SPIRIT_OF_ASH"
+              },
+              {
+                "id": "CARD.MASTER_OF_STRATEGY"
+              },
+              {
+                "id": "CARD.SHOCKWAVE"
+              },
+              {
+                "id": "CARD.FASTEN"
+              },
+              {
+                "id": "CARD.JACKPOT"
+              },
+              {
+                "id": "CARD.SEEKER_STRIKE"
+              }
+            ],
+            "current_gold": 99,
+            "current_hp": 64,
+            "damage_taken": 0,
+            "event_choices": [
+              {
+                "title": {
+                  "key": "SPECIALIZED.title",
+                  "table": "modifiers"
+                }
+              },
+              {
+                "title": {
+                  "key": "INSANITY.title",
+                  "table": "modifiers"
+                }
+              },
+              {
+                "title": {
+                  "key": "ALL_STAR.title",
+                  "table": "modifiers"
+                }
+              }
+            ],
+            "gold_gained": 0,
+            "gold_lost": 0,
+            "gold_spent": 0,
+            "gold_stolen": 0,
+            "hp_healed": 64,
+            "max_hp": 80,
+            "max_hp_gained": 0,
+            "max_hp_lost": 0,
+            "player_id": 76561199478884605
+          }
+        ],
+        "rooms": [
+          {
+            "model_id": "EVENT.NEOW",
+            "room_type": "event",
+            "turns_taken": 0
+          }
+        ]
+      },
+      {
+        "map_point_type": "monster",
+        "player_stats": [
+          {
+            "card_choices": [
+              {
+                "card": {
+                  "floor_added_to_deck": 2,
+                  "id": "CARD.SLICE"
+                },
+                "was_picked": true
+              },
+              {
+                "card": {
+                  "id": "CARD.FINISHER"
+                },
+                "was_picked": false
+              },
+              {
+                "card": {
+                  "id": "CARD.STONE_ARMOR"
+                },
+                "was_picked": false
+              }
+            ],
+            "cards_gained": [
+              {
+                "id": "CARD.SLICE"
+              }
+            ],
+            "current_gold": 112,
+            "current_hp": 70,
+            "damage_taken": 0,
+            "gold_gained": 13,
+            "gold_lost": 0,
+            "gold_spent": 0,
+            "gold_stolen": 0,
+            "hp_healed": 6,
+            "max_hp": 80,
+            "max_hp_gained": 0,
+            "max_hp_lost": 0,
+            "player_id": 76561199090321169
+          },
+          {
+            "card_choices": [
+              {
+                "card": {
+                  "floor_added_to_deck": 2,
+                  "id": "CARD.SHRUG_IT_OFF"
+                },
+                "was_picked": true
+              },
+              {
+                "card": {
+                  "id": "CARD.TREMBLE"
+                },
+                "was_picked": false
+              },
+              {
+                "card": {
+                  "id": "CARD.DEATHS_DOOR"
+                },
+                "was_picked": false
+              }
+            ],
+            "cards_gained": [
+              {
+                "floor_added_to_deck": 2,
+                "id": "CARD.SHRUG_IT_OFF"
+              }
+            ],
+            "current_gold": 109,
+            "current_hp": 61,
+            "damage_taken": 9,
+            "gold_gained": 10,
+            "gold_lost": 0,
+            "gold_spent": 0,
+            "gold_stolen": 0,
+            "hp_healed": 6,
+            "max_hp": 80,
+            "max_hp_gained": 0,
+            "max_hp_lost": 0,
+            "player_id": 76561199478884605
+          }
+        ],
+        "rooms": [
+          {
+            "model_id": "ENCOUNTER.SLUDGE_SPINNER_WEAK",
+            "monster_ids": [
+              "MONSTER.SLUDGE_SPINNER"
+            ],
+            "room_type": "monster",
+            "turns_taken": 2
+          }
+        ]
+      }
+    ]
+  ],
+  "modifiers": [
+    {
+      "id": "MODIFIER.SPECIALIZED"
+    },
+    {
+      "id": "MODIFIER.INSANITY"
+    },
+    {
+      "id": "MODIFIER.ALL_STAR"
+    },
+    {
+      "id": "MODIFIER.CHARACTER_CARDS",
+      "props": {
+        "model_ids": [
+          {
+            "name": "CharacterModel",
+            "value": "CHARACTER.IRONCLAD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MODIFIER.CHARACTER_CARDS",
+      "props": {
+        "model_ids": [
+          {
+            "name": "CharacterModel",
+            "value": "CHARACTER.SILENT"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MODIFIER.CHARACTER_CARDS",
+      "props": {
+        "model_ids": [
+          {
+            "name": "CharacterModel",
+            "value": "CHARACTER.REGENT"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MODIFIER.CHARACTER_CARDS",
+      "props": {
+        "model_ids": [
+          {
+            "name": "CharacterModel",
+            "value": "CHARACTER.NECROBINDER"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MODIFIER.CHARACTER_CARDS",
+      "props": {
+        "model_ids": [
+          {
+            "name": "CharacterModel",
+            "value": "CHARACTER.DEFECT"
+          }
+        ]
+      }
+    }
+  ],
+  "platform_type": "steam",
+  "players": [
+    {
+      "badges": [],
+      "character": "CHARACTER.IRONCLAD",
+      "deck": [
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.ASCENDERS_BANE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.ARMAMENTS"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.ARMAMENTS"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.ARMAMENTS"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.ARMAMENTS"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.ARMAMENTS"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.COLD_SNAP"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.SPIRIT_OF_ASH"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.CASCADE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.COLOSSUS"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.SOUL_STORM"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.DEBILITATE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.RAINBOW"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.WHIRLWIND"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.DEFRAGMENT"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.IRON_WAVE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.GAMMA_BLAST"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.ORBIT"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.MEMENTO_MORI"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.BARRICADE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.NULL"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.PERFECTED_STRIKE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.KNOW_THY_PLACE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.REAP"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.DASH"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.ADAPTIVE_STRIKE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.SHATTER"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.DREDGE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.CLEANSE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.DEATHBRINGER"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.BIG_BANG"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.AFTERIMAGE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.HOTFIX"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.CREATIVE_AI"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.HEADBUTT"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.SEEKING_EDGE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.HIDDEN_GEM"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.ULTIMATE_DEFEND"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.SPLASH"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.ENTROPY"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.LIFT"
+        },
+        {
+          "floor_added_to_deck": 2,
+          "id": "CARD.SLICE"
+        }
+      ],
+      "id": 76561199090321169,
+      "max_potion_slot_count": 2,
+      "potions": [],
+      "relics": [
+        {
+          "floor_added_to_deck": 1,
+          "id": "RELIC.BURNING_BLOOD"
+        }
+      ]
+    },
+    {
+      "badges": [],
+      "character": "CHARACTER.IRONCLAD",
+      "deck": [
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.ASCENDERS_BANE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.FOCUSED_STRIKE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.FOCUSED_STRIKE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.FOCUSED_STRIKE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.FOCUSED_STRIKE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.FOCUSED_STRIKE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.VOID_FORM"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.GLIMMER"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.PARTICLE_WALL"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.HAUNT"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.FOOTWORK"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.LEGION_OF_BONE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.SWORD_SAGE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.VOLTAIC"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.MURDER"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.SHROUD"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.JUGGLING"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.BLOOD_WALL"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.HAND_TRICK"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.SHARED_FATE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.BURY"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.GLITTERSTREAM"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.ERADICATE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.ALIGNMENT"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.NEUROSURGE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.MOMENTUM_STRIKE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.SOW"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.PILLAGE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.UP_MY_SLEEVE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.DOUBLE_ENERGY"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.GUNK_UP"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.PUTREFY"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.INFLAME"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.DEMONIC_SHIELD"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.HIDDEN_DAGGERS"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.SPIRIT_OF_ASH"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.MASTER_OF_STRATEGY"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.SHOCKWAVE"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.FASTEN"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.JACKPOT"
+        },
+        {
+          "floor_added_to_deck": 1,
+          "id": "CARD.SEEKER_STRIKE"
+        },
+        {
+          "floor_added_to_deck": 2,
+          "id": "CARD.SHRUG_IT_OFF"
+        }
+      ],
+      "id": 76561199478884605,
+      "max_potion_slot_count": 2,
+      "potions": [],
+      "relics": [
+        {
+          "floor_added_to_deck": 1,
+          "id": "RELIC.BURNING_BLOOD"
+        }
+      ]
+    }
+  ],
+  "run_time": 1060,
+  "schema_version": 9,
+  "seed": "C8DYZ1F5XV",
+  "start_time": 1777203656,
+  "was_abandoned": true,
+  "win": false
+}
