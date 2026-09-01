@@ -187,8 +187,8 @@ players = {'bailey': {'directory': 'Bailey Run Files', 'steam_id': 7656119947888
            'ryan': {'directory': 'Ryan Run Files', 'steam_id': 76561199123780431}}
 
 player = 'bailey'
-directory = Path(players['bailey']['directory'])
-steam_id = players['bailey']['steam_id']
+directory = Path(players[player]['directory'])
+steam_id = players[player]['steam_id']
 
 
 print_a10_solo_win_rate(directory)
