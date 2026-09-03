@@ -182,6 +182,32 @@ def print_a10_solo_win_rate_by_class(directory, character):
     print()
 
 
+def print_a10_solo_win_rate_by_classes(directory, characters):
+    a10_solo_runs = []
+    
+    for file_path in directory.iterdir():
+        data = json.loads(file_path.read_text(encoding='utf-8'))
+        if data['ascension'] == 10 and len(data['players']) == 1:
+            a10_solo_runs.append(data)
+
+    wins = 0
+    losses = 0
+    for run in a10_solo_runs:
+        if run['players'][0]['character'] in characters:
+            if run['win'] == True:
+                wins += 1
+            elif run ['win'] == False:
+                losses += 1
+
+    winrate = round(100 * wins / (wins + losses), 1)
+
+    print(f'A10 Solo {', '.join([character.split('.')[1].title() for character in characters])} Win Stats')
+    print(f'Wins: {wins}, Losses: {losses}')
+    print(f'Winrate: {winrate}%')
+    print()
+
+
+
 players = {'bailey': {'directory': 'Bailey Run Files', 'steam_id': 76561199478884605},
            'josh': {'directory': 'Josh Run Files', 'steam_id': 76561199090321169},
            'ryan': {'directory': 'Ryan Run Files', 'steam_id': 76561199123780431}}
@@ -196,8 +222,9 @@ print_multiplayer_run_rate(directory)
 print_a10_solo_act_1_death_rate(directory)
 print_doll_room_pick_rate(directory, steam_id)
 print_clone_win_rate(directory, steam_id)
-# print_a10_solo_win_rate_by_class(directory, 'CHARACTER.IRONCLAD')
-# print_a10_solo_win_rate_by_class(directory, 'CHARACTER.SILENT')
-# print_a10_solo_win_rate_by_class(directory, 'CHARACTER.REGENT')
-# print_a10_solo_win_rate_by_class(directory, 'CHARACTER.NECROBINDER')
-# print_a10_solo_win_rate_by_class(directory, 'CHARACTER.DEFECT')
+print_a10_solo_win_rate_by_class(directory, 'CHARACTER.IRONCLAD')
+print_a10_solo_win_rate_by_class(directory, 'CHARACTER.SILENT')
+print_a10_solo_win_rate_by_class(directory, 'CHARACTER.REGENT')
+print_a10_solo_win_rate_by_class(directory, 'CHARACTER.NECROBINDER')
+print_a10_solo_win_rate_by_class(directory, 'CHARACTER.DEFECT')
+print_a10_solo_win_rate_by_classes(directory, ['CHARACTER.IRONCLAD', 'CHARACTER.SILENT', 'CHARACTER.REGENT', 'CHARACTER.NECROBINDER'])
